@@ -13,10 +13,3 @@
 <a href="https://www.linkedin.com/in/tranquyenbk173/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:tranquyenhd17@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 
----
-
-🎬 My favorite YouTube video recently: [watch here](https://youtu.be/GrFiIFFMUDg?si=CR904YgRBhuqhKLZ)
-
-⚗️✨  *Sending a little luck your way today!*
-
-<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/4890ee21-9d3d-4b33-bf94-046456262354" />
